@@ -5,3 +5,15 @@ Welcome to the altice-automation wiki!
 * init npm
 * after using `nvm use 12`
 * npm install cypress --save-dev
+
+
+* **Creatives**
+  * `Dev` - https://altice.dev.kargo.com/api/v1/creatives
+
+* **Kraken Exporter** `Recommend Postman because lengthy payload`
+  * `Prod` - https://altice.prod.kargo.com/api/v1/kraken-exporter?token=97hYCnj1UcQRjGaoznHC
+  * `Dev` - https://altice.dev.kargo.com/api/v1/kraken-exporter?token=97hYCnj1UcQRjGaoznHC
+
+
+* Good for automation:
+  * https://kargo1.atlassian.net/browse/ALT-573
