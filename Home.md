@@ -6,7 +6,7 @@ Welcome to the altice-automation wiki!
 * after using `nvm use 12`
 * npm install cypress --save-dev
 
-
+ℹ️  - Make sure to grab bearer token from browser session
 * **Creatives**
   * `Dev` - https://altice.dev.kargo.com/api/v1/creatives
 
