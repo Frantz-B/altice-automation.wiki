@@ -36,3 +36,7 @@ Welcome to the altice-automation wiki!
       return Math.floor(goal * buffer);
     }
   * https://github.com/KargoGlobal/kam/blob/7845cebdedc42376e6b670f21bc74fc8c62c958b/src/service/kraken-service/LineItemPayload.ts#L98
+
+*** 
+* S3 link for file uploads
+  * https://s3.console.aws.amazon.com/s3/buckets/storage.kargo.com/kam/altice/?region=us-east-1&tab=overview#
