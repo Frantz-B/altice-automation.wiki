@@ -24,3 +24,15 @@ Welcome to the altice-automation wiki!
 
 * Good for automation:
   * https://kargo1.atlassian.net/browse/ALT-573
+  * ALT-625
+
+
+
+***
+* Default Buffer for Altice Line-items
+  * ```typescript 
+    public addBufferGoal(goal: number): number {
+      const buffer = 1.03;
+      return Math.floor(goal * buffer);
+    }
+  * https://github.com/KargoGlobal/kam/blob/7845cebdedc42376e6b670f21bc74fc8c62c958b/src/service/kraken-service/LineItemPayload.ts#L98
