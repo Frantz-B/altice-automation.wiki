@@ -6,7 +6,7 @@ In  Altice we needed way for QA to test the metrics. For that we have added a AP
 
 To Add/Update Metrics:
 * Route:
-  * **POST** - https://altice.prod.kargo.com/api/v1/advertisers/{{:advertiserId}}/markAsTest
+  * **POST** - https://altice.dev.kargo.com/api/v1/advertisers/{{:advertiserId}}/markAsTest
 
 * Payload:
   * ```json 
@@ -48,7 +48,7 @@ To Add/Update Metrics:
 
 * To Clear Metrics:
   * Route:
-    * **POST** - https://altice.prod.kargo.com/api/v1/test-metrics/clear
+    * **POST** - https://altice.dev.kargo.com/api/v1/test-metrics/clear
 
 
 
