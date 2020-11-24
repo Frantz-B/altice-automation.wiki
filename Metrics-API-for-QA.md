@@ -54,4 +54,4 @@ To Add/Update Metrics:
 
 ***
 
-📌  - https://kargo1.atlassian.net/wiki/spaces/UT/pages/1557200965/Metrics+API+for+QA
+📌 - **From Confluence Page** : https://kargo1.atlassian.net/wiki/spaces/UT/pages/1557200965/Metrics+API+for+QA
